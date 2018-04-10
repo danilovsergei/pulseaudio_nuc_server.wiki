@@ -4,7 +4,7 @@ I assume you saved it as ~/Downloads/pulseaudio_nucserver_2018-04-05T01_14.tar.x
 2. Prepare your usb flash to make it bootable.
   * Run `dmesg` command in terminal to find out usb device name.
   * In dmesg output Find out latest record mentions `Attached SCSI removable disk`\
-    Mine looks like `[sdc] Attached SCSI removable disk`. Which means sdc is my usb device name.\
+    Mine looks like `[sdc] Attached SCSI removable disk`. Which means sdc is my usb device name.
   * Write it down and make sure to correctly type it. Its very important.
   * We are going to wipe everything from /dev/sdc and create new FAT32 EFI partition:\
     **WARNING** Make sure to use correct device name. With wrong name you can wipe your main disk!!
