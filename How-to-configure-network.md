@@ -9,7 +9,7 @@ Let take a look at the usb contents one more time:
     pulseaudio.iso
 ```
 Main nuc image kept in the pulseaudio.iso and its readonly.\
-However user can provide additional archives with files which will be applied on top of the main image during each boot.\
+However user can provide additional archives with files which will be applied on top of the main image.\
 For example there maybe several files formatted as `*-pulseaudio_custom_rootfs.tar.bz2` on local usb:
 ```
   # ls -1 --group-directories-first /mnt/usbstick/*custom_rootfs.tar.bz2
@@ -17,6 +17,8 @@ For example there maybe several files formatted as `*-pulseaudio_custom_rootfs.t
     01-network-pulseaudio_custom_rootfs.tar.bz2
     02-rootpassword-pulseaudio_custom_rootfs.tar.bz2
 ```
+These files will be applied on boot during initrd stage in their natural order(00 first, then 01 and so on) and override contents of the main image.
+
 Check out included `00-pulseaudio_custom_rootfs.tar.bz2` for reference. Its just an archive where each file has exactly absolute path it suppose to override on nuc.
 
 Let create custom archive with wifi connection using password.
