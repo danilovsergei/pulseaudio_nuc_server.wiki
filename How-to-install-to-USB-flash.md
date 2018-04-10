@@ -21,9 +21,9 @@ I assume you saved it as ~/Downloads/pulseaudio_nucserver_2018-04-05T01_14.tar.x
        00-pulseaudio_custom_rootfs.tar.bz2
        pulseaudio.iso
     ```
-  * That's it! It should be enough to boot this usb using default settings.
-    However you probably also would want to make nuc automatically connect to your network.
-    While default settings only allow to connect it via ethernet using dhcp.
+  * That's it! It should be enough to boot this usb using default settings.\
+    However you probably also would want to make nuc automatically connect to your network.\
+    While default settings only allow to connect it via ethernet using dhcp.\
     Checkout [How to configure network](https://github.com/danilovsergei/pulseaudio_nuc_server/wiki/How-to-configure-network) to setup automatic connection to wifi hotspot or static ethernet 
     
     
