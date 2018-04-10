@@ -11,9 +11,11 @@ I assume you saved it as ~/Downloads/pulseaudio_nucserver_2018-04-05T01_14.tar.x
 
     **`wipefs -a /dev/sdc`**  to wipe all existing partitions from usb\
     **`sgdisk --new=1:0:0 --typecode=1:ef00 /dev/sdc`**     to create new bootable EFI partition\
-    **`mkfs.vfat -F32 -n PULSE /dev/sdc1`**     to format partition to FAT32\
-  * Mount flash and extract pulseaudio archive on it. I assume you mounted it to /mnt/usbstick:\
-    `tar xfv ~/Downloads/pulseaudio_nucserver_2018-04-05T01_14.tar.xz -C /mnt/usbstick`
+    **`mkfs.vfat -F32 -n PULSE /dev/sdc1`**     to format partition to FAT32
+  * Mount flash and extract pulseaudio archive on it. I assume you mounted it to /mnt/usbstick:
+    ```
+    tar xfv ~/Downloads/pulseaudio_nucserver_2018-04-05T01_14.tar.xz -C /mnt/usbstick
+    ```
     Usb content should like like:
     ```
     # ls -1 --group-directories-first /mnt/usbstick
