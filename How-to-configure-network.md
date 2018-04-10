@@ -33,7 +33,7 @@ Below I'm going to create everything manually to explain process better:
 2. Edit `~/wifi/etc/NetworkManager/system-connections/wifi` with lines:
    ```
     [connection]
-    id=Gl_5g
+    id=wifi
     uuid=eb1b27c8-7ad2-4495-9a4e-305360919dab
     type=wifi
     autoconnect-priority=10
