@@ -1,5 +1,5 @@
 Pulseaudio nuc server shipped as an single archive.\
-1. First of all download latest pulseaudio_nucserver archive from [Released page](https://github.com/danilovsergei/pulseaudio_nuc_server/releases)\
+1. First of all download latest pulseaudio_nucserver archive from [Releases page](https://github.com/danilovsergei/pulseaudio_nuc_server/releases)\
 I assume you saved it as ~/Downloads/pulseaudio_nucserver_2018-04-05T01_14.tar.xz
 2. Prepare your usb flash to make it bootable.
   * Run `dmesg` command in terminal to find out usb device name.
